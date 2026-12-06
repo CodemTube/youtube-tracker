@@ -9,6 +9,8 @@ Built for creators who want to keep an eye on competitors, collaborators or thei
 
 **Runs for free on GitHub Actions** — no server, no YouTube API key, no quota limits.
 
+▶️ **Demo:** [watch the 37-second YouTube Short](https://youtube.com/shorts/rozh-hrfhU8)
+
 ## Features
 
 - **Any channel format** — `@handle`, channel URL or `UC…` ID; handles are resolved once and cached
