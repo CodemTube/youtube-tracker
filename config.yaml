@@ -1,0 +1,18 @@
+# Language of the Telegram messages: en or uz
+language: en
+
+# Send alerts for Shorts too? (can be overridden per channel)
+include_shorts: true
+
+# Channels to track. Each entry is a @handle, a channel URL or a UC... channel ID,
+# or a mapping with extra options.
+channels:
+  - "@CodemTube"
+
+  - channel: UC_x5XG1OV2P6uZZ5FSM9Ttw        # Google for Developers
+    name: Google for Developers               # optional: name shown in messages
+
+  # Example with filters (remove the # to use it):
+  # - channel: https://www.youtube.com/@SomeCreator
+  #   keywords: [python, tutorial]            # only videos whose title contains one of these
+  #   include_shorts: false                   # ignore this channel's Shorts
